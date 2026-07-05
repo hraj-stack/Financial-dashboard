@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "name": "Jane Smith",
+    "age": 30,
+    "pan": "ABCDE5678F",
+    "aadhaar": "XXXX-XXXX-9999",
+    "occupation": "VP of Finance",
+    "employmentType": "Private Employee",
+    "monthlyIncome": 350000,
+    "annualIncome": 4200000,
+    "incomeSource": "Salary + Dividends",
+    "confidence": { "name": 100, "income": 100, "employment": 100 }
+  },
+  "banking": {
+    "banks": ["Citi Bank", "HDFC Bank"],
+    "accounts": 2,
+    "currentBalance": 1800000,
+    "avgBalance": 1500000,
+    "monthlyCashFlow": 280000,
+    "totalCredits": 4200000,
+    "totalDebits": 2400000,
+    "activity": "Highly Active"
+  },
+  "investments": [
+    { "type": "Mutual Funds", "amount": 5000000, "currentValue": 6500000, "cagr": 15.6, "pl": 1500000, "status": "Active" },
+    { "type": "Stocks", "amount": 2500000, "currentValue": 3800000, "cagr": 21.2, "pl": 1300000, "status": "Active" }
+  ],
+  "insurance": [
+    { "type": "Term Life", "provider": "HDFC Life", "premium": 45000, "coverage": 30000000, "status": "Active", "renewal": "Nov 2026" }
+  ],
+  "scores": {
+    "financialHealth": 92,
+    "investmentDiversity": 88,
+    "riskProfile": 75,
+    "wealthGrowth": 90
+  },
+  "netWorth": {
+    "current": 11500000,
+    "assets": 12100000,
+    "liabilities": 600000,
+    "breakdown": {
+      "banking": 1800000,
+      "investments": 10300000,
+      "insurance": 0,
+      "realEstate": 0
+    }
+  },
+  "projections": {
+    "yr1": 12800000,
+    "yr5": 19500000,
+    "yr10": 34800000
+  }
+}
